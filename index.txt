@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crece 360 Digital</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #f0f4ff, #ffffff, #dbeafe);
+      color: #1e293b;
+      text-align: center;
+    }
+    header {
+      padding: 2rem 1rem;
+    }
+    header img {
+      width: 120px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+    }
+    p {
+      max-width: 600px;
+      margin: 0 auto 1.5rem;
+      font-size: 1.1rem;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+    .feature {
+      background: #fff;
+      border-radius: 1rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+    .feature:hover {
+      transform: translateY(-5px);
+    }
+    .promo {
+      background: #2563eb;
+      color: #fff;
+      padding: 2rem 1rem;
+      border-radius: 1rem;
+      margin: 2rem auto;
+      max-width: 700px;
+    }
+    .promo h2 {
+      margin-bottom: 1rem;
+    }
+    .btn-whatsapp, .btn-facebook {
+      display: inline-block;
+      margin: 0.5rem;
+      color: #fff;
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      font-size: 1.2rem;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+    .btn-whatsapp {
+      background-color: #25d366;
+    }
+    .btn-whatsapp:hover {
+      background-color: #1ebe5d;
+    }
+    .btn-facebook {
+      background-color: #1877f2;
+    }
+    .btn-facebook:hover {
+      background-color: #0f5ac6;
+    }
+    footer {
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      color: #475569;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://cdn-icons-png.flaticon.com/512/1042/1042339.png" alt="Logo Crece 360 Digital" />
+    <h1>Crece 360 Digital</h1>
+    <p>Explora nuestros productos digitales y obtén acceso gratuito al curso de <strong>Bajo Eléctrico para Principiantes</strong>.</p>
+  </header>
+
+  <section class="features">
+    <div class="feature">
+      <h3>Cursos Online</h3>
+      <p>Accede a una amplia variedad de cursos digitales que te ayudarán a mejorar tus habilidades desde casa.</p>
+    </div>
+    <div class="feature">
+      <h3>Ebooks y Recursos</h3>
+      <p>Descubre materiales descargables con estrategias para el crecimiento personal y profesional.</p>
+    </div>
+    <div class="feature">
+      <h3>Promociones Especiales</h3>
+      <p>Obtén descuentos y acceso exclusivo a nuevos lanzamientos digitales.</p>
+    </div>
+  </section>
+
+  <section class="promo">
+    <h2>🎸 ¡Curso Gratis de Bajo Eléctrico para Principiantes!</h2>
+    <p>Aprende a tocar desde cero con nuestro curso completo. ¡Empieza tu viaje musical hoy mismo!</p>
+    <a class="btn-whatsapp" href="https://wa.me/50233303953?text=Hola%20quiero%20mi%20curso%20gratis%20de%20bajo%20eléctrico%20para%20principiantes" target="_blank">Solicita tu curso en WhatsApp</a>
+    <a class="btn-facebook" href="https://www.facebook.com/crece360digital" target="_blank">Síguenos en Facebook</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Crece 360 Digital. Todos los derechos reservados.</p>
+    <p>🌐 URL del sitio (para copiar y pegar): <strong>https://crece360digital.vercel.app</strong></p>
+  </footer>
+</body>
+</html>
